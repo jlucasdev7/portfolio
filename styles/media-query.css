@@ -1,0 +1,35 @@
+@media screen and (min-width: 768px) {
+    main {
+        grid-template-columns: auto 300px 1fr auto;
+    }
+
+    #record {
+        grid-column: 2/3;
+        height: fit-content;
+        position: sticky;
+        top: 65px;
+    }
+
+    #details {
+        grid-column: 3/4;
+    }
+
+    #skill-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #projects-container .project {
+        flex-direction: row-reverse;
+        justify-content: space-between;
+    }
+
+    #projects-container .projeto-info {
+        max-width: 80%;
+    }
+
+    #project-container .project-photo {
+        aspect-ratio: 1/1;
+        max-width: 20%;
+        max-height: 200px;
+    }
+}

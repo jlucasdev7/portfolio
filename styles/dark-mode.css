@@ -1,0 +1,122 @@
+body.dark {
+    background-color: var(--fundo-principal-escuro);
+    color: var(--texto-inverso);
+}
+
+.dark header {
+    background-color: var(--destaque-escuro);
+}
+
+.dark #menu a {
+    color: var(--texto)
+}
+
+.dark #menu a:hover {
+    background-color: var(--destaque-inverso-escuro);  
+    color: var(--destaque-escuro);
+}
+
+.dark #record {
+    background-color: var(--fundo-card-escuro);
+}
+
+.dark #record .photo {
+    border: 5px solid var(--fundo-card-escuro);
+    outline: 5px solid var(--destaque-escuro);
+}
+
+.dark #record h1 {
+    color: var(--destaque-escuro);
+}
+
+.dark #social a {
+    color: var(--destaque-escuro);
+}
+
+.dark #social a:hover {
+    color: var(--destaque-inverso-escuro);
+}
+
+.dark article {
+    background-color: var(--fundo-card-escuro);
+    color: var(--destaque-escuro);
+}
+
+.dark article h2 {
+    color: var(--destaque-escuro);
+}
+
+.dark #skill-container .name {
+    color: var(--texto-inverso);
+}
+
+.dark #skill-container .porcent {
+    color: var(--destaque-escuro);
+}
+
+.dark #skill-container .bar {
+    background-color: var(--fundo-principal-escuro);
+}
+
+.dark #skill-container .progress {
+    background-color: var(--destaque-inverso-escuro);
+}
+
+.dark #formation-container {
+    color: var(--texto-inverso);
+}
+
+.dark #formation-container .course {
+    background-color: var(--fundo-principal-escuro);
+    border-left: 5px solid var(--destaque-inverso-escuro);
+}
+
+.dark #formation-container .course:hover {
+    border-left-width: 15px;
+    border-color: var(--destaque-escuro);
+}
+
+.dark #formation-container .institution {
+    color: var(--destaque-inverso-escuro);
+}
+
+.dark #projects-container {
+    color: var(--texto-inverso);
+}
+
+.dark #projects-container .project {
+    background-color: var(--fundo-principal-escuro);
+    border-left: 5px solid var(--destaque-inverso-escuro);
+}
+
+.dark #projects-container .project:hover {
+    border-color: var(--destaque-escuro);
+    border-left-width: 15px;
+}
+
+.dark #projects-container .title {
+    color: var(--destaque-inverso-escuro);
+}
+
+.dark #projects-container .description a {
+    color: var(--destaque-escuro);
+    text-decoration: none;
+}
+
+.dark #projects-container .description a:hover {
+    color: var(--destaque-inverso-escuro);
+    text-decoration: underline;
+}
+
+.dark footer {
+    background-color: var(--destaque-escuro);
+    color: var(--texto);
+}
+
+.dark footer a{
+    color: var(--texto);
+}
+
+.dark footer a:hover {
+    color: var(--destaque-inverso-escuro);
+}

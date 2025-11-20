@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+@import url(./initial.css);
+@import url(./header.css);
+@import url(./main.css);
+@import url(./formation-container.css);
+@import url(./projects-container.css);
+@import url(./skill-container.css);
+@import url(./footer.css);
+@import url(./dark-mode.css);
+@import url(./media-query.css);

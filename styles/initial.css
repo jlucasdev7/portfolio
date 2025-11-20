@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+    --fundo-principal: #f5f5f5;
+    --fundo-principal-escuro:#212529;
+    --fundo-card: #ffffff;
+    --fundo-card-escuro: #495057;
+
+    --texto: #222222;
+    --texto-inverso: #ffffff;
+    
+    --destaque: #0077ff;
+    --destaque-escuro: #fc440f;
+    --destaque-inverso: #66bbff;
+    --destaque-inverso-escuro: #990100;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.5em;
+    background-color: var(--fundo-principal);
+    color: var(--texto);
+}

@@ -1,0 +1,29 @@
+#formation-container {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 20px;
+    color: var(--texto);
+}
+
+#formation-container .course {
+    background-color: var(--fundo-principal);
+    border-radius: 8px;
+    border-left: 5px solid var(--destaque-inverso);
+    padding-left: 15px;
+    transition: border-width 0.5s, border-color 0.5s;
+}
+
+#formation-container .course:hover {
+    border-left-width: 15px;
+    border-color: var(--destaque);
+    cursor: pointer;
+}
+
+#formation-container .period {
+    font-size: 1em;
+}
+
+#formation-container .institution {
+    color: var(--destaque-inverso);
+    font-size: 1.1em;
+}
